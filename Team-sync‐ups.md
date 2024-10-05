@@ -1,8 +1,8 @@
-03-oct-24 minutes (kick-off with ITMO):
+`03-oct-24` minutes (kick-off with ITMO):
 - Transferred context to curator
-- First step is to try out the flow, return back with feedback from Yadro
+- First step is to try out the flow on code-snippets (not full-sized projects), return back with feedback from Yadro
 
-30-sep-24 minutes (kick-off with Yadro):
+`30-sep-24` minutes (kick-off with Yadro):
 - Look for literature on compiler-assisted fuzzing
 - Courses/papers/tutorials on CPU components (ITMO chip design school, Harris & Harris, etc)
   - Check out Harris & Harris in TG chat
