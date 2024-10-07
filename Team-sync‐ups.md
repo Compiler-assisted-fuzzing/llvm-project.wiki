@@ -1,4 +1,4 @@
-`07-oct-24`:
+`07-oct-24` (Syntacore):
 - Brainstormed on where the compiler can impact the BPU:
   - Reverse the PGO data: use the probabilities from profile and reverse them
   - MBB Placement pass: excessive branching
