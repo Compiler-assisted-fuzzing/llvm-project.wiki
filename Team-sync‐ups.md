@@ -1,3 +1,18 @@
+`07-oct-24`:
+- Brainstormed on where the compiler can impact the BPU:
+  - Reverse the PGO data: use the probabilities from profile and reverse them
+  - MBB Placement pass: excessive branching
+  - Try to break the short branches strategy
+  - Try to break the alignment (to the allowed point)
+  - Use `nop`s before-after branches
+- LicheePi and Cyclon4 boards are on the way. ETA: next week
+- Think about using the [GCC Compiler farm](https://gcc.gnu.org/wiki/CompileFarm)
+
+`06-oct-24`:
+- Aligned BPU and LLVM expertises with the team
+- Investigated code snippets for BPU testing
+- Introduced the verification guidelines
+
 `03-oct-24` minutes (kick-off with ITMO):
 - Transferred context to curator
 - First step is to try out the flow on code-snippets (not full-sized projects), return back with feedback from Syntacore
