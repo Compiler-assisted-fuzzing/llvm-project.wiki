@@ -1,3 +1,9 @@
+`10-oct-24` (ITMO):
+- Transferred more context and plans to curator
+- Asked for literature on CPU verification via fuzzing
+- We should prepare for bring-up of automatic pipeline creation (which should start soon after the RISC-V boards arrive)
+- Agreed on all-hands sync-up (ITMO & Syntacore): on a next monday sync (`21-oct-24`)
+
 `07-oct-24` (Syntacore):
 - Brainstormed on where the compiler can impact the BPU:
   - Reverse the PGO data: use the probabilities from profile and reverse them
