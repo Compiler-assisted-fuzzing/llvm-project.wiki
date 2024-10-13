@@ -1,7 +1,7 @@
 Guidelines on how to add new fuzzing component:
 
-- Add it to list in `Clang.cpp`
-- Create it in LLVMCompilerAssistedFuzzing library (FuzzInfo.*) files. Make sure to add it to `Components` array!
+- Add it to list in `Clang.cpp` (`CorrectOpts` vector)
+- Create it in LLVMCompilerAssistedFuzzing library (basically add it to `FuzzInfo.*` files). Make sure to add it to `Components` array!
 - Additionally add it to `--fuzz` option's Values in `Options.td`
 - You're good to go
 
