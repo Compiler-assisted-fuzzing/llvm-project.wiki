@@ -11,7 +11,7 @@ Guidelines on how to fuzz anything:
 - For reproducibility please set the `--fseed=<number>` flag, making the fuzzer use the same seed for all files in the project you're fuzzing
 - When breaking a patch:
   1. Use predicate `isFuzzed` with your component added. If random numbers are required, use `fuzzedIntRange`
-  2. Add an `ALWAYS_ENABLED_STATISTIC` at the top of file you fuzz
+  2. Add an `ALWAYS_ENABLED_STATISTIC` at the top of file you fuzz: it shows how many times a predicate was accessed
 
 *TODO: Refactor seed and statistics a bit so that we don't have to set this up*
 
