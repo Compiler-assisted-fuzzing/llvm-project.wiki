@@ -1,3 +1,12 @@
+`13-oct-24`:
+- Widened and transferred context for BPU to the team (see the [issue](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/1))
+- Decided what to do next: we need to start working on LLVM
+  - Denis takes the [HotColdSplitting](https://github.com/llvm/llvm-project/blob/main/llvm/lib/Transforms/IPO/HotColdSplitting.cpp) pass
+  - Dmitry Zubakhin will work on reviving the [`noop` insertion pass]() for RISC-V **and** on RISC-V boards bring-up
+  - Arseny will work on [relocation relaxation elimination](https://github.com/llvm/llvm-project/blob/main/llvm/lib/Target/RISCV/MCTargetDesc/RISCVAsmBackend.cpp)
+  - So the [Machine Block placement](https://github.com/llvm/llvm-project/blob/main/llvm/lib/CodeGen/MachineBlockPlacement.cpp) pass remains for Dmitry Sokolov
+  - All tasks will be filed as Github issues
+
 `10-oct-24` (ITMO):
 - Transferred more context and plans to curator
 - Asked for literature on CPU verification via fuzzing
