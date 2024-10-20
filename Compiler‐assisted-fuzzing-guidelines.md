@@ -19,3 +19,4 @@ Guidelines on how to write code snippets:
 
 - See [this](https://riscv.org/wp-content/uploads/2018/12/14.25-Tao-Liu-Richard-Ho-UVM-based-RISC-V-Processor-Verification-Platform.pdf) presentation
 
+*Note*: it is also possible to dump the seed and stats from compiler-assisted fuzzer prototype. Just pass the `-fuzz-stats-dump` and `-fseed-dump` to the Clang when compiling
