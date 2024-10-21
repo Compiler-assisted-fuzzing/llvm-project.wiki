@@ -1,5 +1,5 @@
 `20-oct-24`:
-- Deeply reviewed first PR to our compiler-assisted fuzzer, showed to the team what is expected to be an output
+- Deeply reviewed first PR to our compiler-assisted fuzzer, showed the team what is expected to be an output
 - Iterated with Dmitry and Denis on how to "break" their passes
 - Transferred context to Dmitry on what are relaxations
 
