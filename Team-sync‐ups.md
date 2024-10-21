@@ -1,7 +1,26 @@
+`21-oct-24` (Syntacore & ITMO):
+- Transferred whole context on what's going on in the project
+- No-op insertion:
+  - As a first iteration use regular `noop` instructions
+  - Consider using compressed `noop`s?
+- MBB placement:
+  - Play with alignment maybe? > 4kb is next page so we can consider this as a option for fuzz
+- Consider mutating LLVM IR in a specific pass:
+  - It is more generic approach
+  - We should balance this idea with our regular approach
+  - Important meeting with Daniil is scheduled on `24-oct-24`
+- Note that it is possible to **retrieve BPU counters from a CPU**
+- Next meeting with Syntacore is to be scheduled (as `04-nov-24` is a day-off)
+- RISC-V boards are not coming soon:
+  - Boards from Polytech lab are actual
+  - We need to iterate with Anton on bringing up his LeechiPi
+
 `20-oct-24`:
 - Deeply reviewed first PR to our compiler-assisted fuzzer, showed the team what is expected to be an output
 - Iterated with Dmitry and Denis on how to "break" their passes
 - Transferred context to Dmitry on what are relaxations
+- Iterated on Machine Blocks alignment:
+  - it is possible to align them excessively, emulating a `noop` insertion after branches
 
 `13-oct-24`:
 - Widened and transferred context for BPU to the team (see the [issue](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/1))
