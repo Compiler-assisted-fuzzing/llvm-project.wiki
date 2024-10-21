@@ -1,3 +1,8 @@
+`20-oct-24`:
+- Deeply reviewed first PR to our compiler-assisted fuzzer, showed to the team what is expected to be an output
+- Iterated with Dmitry and Denis on how to "break" their passes
+- Transferred context to Dmitry on what are relaxations
+
 `13-oct-24`:
 - Widened and transferred context for BPU to the team (see the [issue](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/1))
 - Decided what to do next: we need to start working on LLVM
