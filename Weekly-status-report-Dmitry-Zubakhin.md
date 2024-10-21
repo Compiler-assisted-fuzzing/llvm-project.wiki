@@ -5,8 +5,8 @@
 
 20-oct-24:
 
-Learn article Writing and LLVM Pass(https://llvm.org/docs/WritingAnLLVMPass.html)
-Try to Integrate Noop pass
+* Learn article Writing and LLVM Pass(https://llvm.org/docs/WritingAnLLVMPass.html)
+* Try to Integrate Noop pass
 Already: 
 * Integrate generic approach
 * x86
