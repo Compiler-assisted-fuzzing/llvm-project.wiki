@@ -15,3 +15,4 @@ Already:
 Need to rewrite in risc-v
 
 Сделать фокус на выравнивание(могут быть легальные падения)
+Разница между 2byte or 4byte nop
