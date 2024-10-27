@@ -1,3 +1,15 @@
+`27-oct-24`:
+- Discussed the LicheePi bring-up:
+  - Arseny will need to take the board from the office ASAP
+  - Dmitry Zubakhin should bring it up by weekend
+  - Dmitry also should research on whether it is possible to poll CSR registers while running the fuzzed project
+- Discussed the MBB placement pass automation:
+  - Sounds like a huge work when done properly
+  - Arseny will need to iterate with Anton on it. Is it possible to postpone the automation until (if?) the project will show the results
+  - Dmitry Sokolov will do a research on whether it is possible to do it cheaply somehow
+- Denis wanted to revive the `noop` insertion pass
+- Decided for Dmitry Zubakhin to focus on the bring-up, with Arseny catching the HotColdSplitting pass fuzzing then
+
 `21-oct-24` (Syntacore & ITMO):
 - Transferred whole context on what's going on in the project
 - No-op insertion:
