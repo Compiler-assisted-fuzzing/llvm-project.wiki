@@ -1,3 +1,14 @@
+`03-oct-24`:
+- Discussed the LicheePi bring-up:
+  - The only thing that remains is an HDMI wire for Dmitry Zubakhin, so that he'll be able to boot Linux up
+- Denis looked closely on `noop` insertion pass and the work on it is almost done
+  - Discussed different instruction combinations which can be treated as a `noop`
+  - Decided to stick with the default ones: `nop`, `add t0, t0, 0`, etc.
+- Dmitry Sokolov was able to fuzz the MBB placement pass, the results are in the [issue](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/2)
+- Iterated with the team on L1I cache ideas:
+  - Copying a *basic block* into buffer and execute code inside the buffer looks like a great task
+  - We'll need to think on how this can be done: generally it is not expressible in LLVM IR
+
 `27-oct-24`:
 - Discussed the LicheePi bring-up:
   - Arseny will need to take the board from the office ASAP
