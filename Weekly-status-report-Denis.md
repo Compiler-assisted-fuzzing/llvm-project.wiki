@@ -12,3 +12,9 @@
 - Looking at LLVM IR
 - Looking at RISCV asm
 - Investigating Hot Cold splitting pass in scope of BPU fuzzing
+
+`10-nov-24`:
+
+- Continuing rewriting nope insertion pass
+- Looking at RISCV L1I cache in scope of fuzzing variants
+- Investigating possibilities of dynamic basic blocks movement for L1I cache fuzzing purposes
