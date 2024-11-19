@@ -18,7 +18,7 @@ GCC folder should contain `sysroot` and `riscv64-unknown-linux-gnu` -- precompil
 ### Linking assembly file
 One may need to use llc to trigger certain pass, and then compile it to ELF format. To do so the following actions should be performed:
 1. Emit bitcode with clang: `./build/bin/clang --target=riscv64-unknown-linux-gnu -march=rv64g -emit-llvm -c ~/test.cpp`
-2. Use llc, but with some additional options: `-march=riscv64 -mcpu=generic-rv64 -mattr=+d -filetype=asm`. Note that it is not always necessary to add these attributes.
+2. Use llc, but with some additional options: `./build/bin/llc -march=riscv64 -mcpu=generic-rv64 -mattr=+d -filetype=asm test.bc`. Note that it is not always necessary to add these attributes.
 3. Use clang again: `./build/bin/clang --target=riscv64-unknown-linux-gnu test.s`
 
 *Note*: it is possible you'll need to specify the `--gcc-toolchain` and `--sysroot` for clang in steps 1 and 3 above
