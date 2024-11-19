@@ -1,4 +1,24 @@
-`03-oct-24`:
+`17-nov-24`:
+- Discussed future plans for face-to-face meeting with Syntacore
+- Deepen team's expretise on Dmitry Sokolov on his PR (MBB-placement)
+- Waiting for noop-insertion pass to land
+
+`11-nov-24` (Syntacore & ITMO):
+- Iterated with Anton on working pipeline:
+  - We should run our tests ASAP
+- Showed our changes to LLVM
+- Decided to schedule next meeting at ITMO (Times):
+  - Arseny will held talk about L1I investigation and LLVM tasks
+
+`10-nov-24`:
+- Aligned the team's expertise on L1I caches from the [issue](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/9)
+- Discussed plans for L1I caches:
+  - Denis can take the basic block copying to buffer
+  - Dmitry Sokolov will continue his work on MBB placement: the next step is to shuffle basic blocks automatically
+  - Arseny will take the function splitting: frequent function splitting (like an unconditional HotColdSplitting pass)
+  - The CI and ssh is up to Dmitry Zubakhin
+
+`03-nov-24`:
 - Discussed the LicheePi bring-up:
   - The only thing that remains is an HDMI wire for Dmitry Zubakhin, so that he'll be able to boot Linux up
 - Denis looked closely on `noop` insertion pass and the work on it is almost done
