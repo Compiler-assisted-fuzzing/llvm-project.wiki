@@ -15,7 +15,7 @@ The error means that the system doesn't see GCC cross-compiler from x86 to RISC-
 
 GCC folder should contain `sysroot` and `riscv64-unknown-linux-gnu` -- precompiled system libraries (for example `libstdc++.so`)
 
-### Linking assembly file
+### Use llc
 One may need to use llc to trigger certain pass, and then compile it to ELF format. To do so the following actions should be performed:
 1. Emit bitcode with clang: `./build/bin/clang --target=riscv64-unknown-linux-gnu -march=rv64g -emit-llvm -c ~/test.cpp`
 2. Use llc, but with some additional options: `./build/bin/llc -march=riscv64 -mcpu=generic-rv64 -mattr=+d -filetype=asm test.bc`. Note that it is not always necessary to add these attributes.
