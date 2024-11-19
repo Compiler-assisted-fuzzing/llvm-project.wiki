@@ -1,3 +1,14 @@
+`17-nov-24`:
+- Reviewed the MBB-placement pass (everything's OK)
+- Created and ran the simple test on LicheePi for my changes
+
+`10-nov-24`:
+- [Scraped](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/9) a lot of information for instruction caches
+- Investigated possible LLVM changes for L1I: unconditional HotColdSplitting pass
+
+`03-nov-24`:
+- [Fuzzed](https://github.com/Compiler-assisted-fuzzing/llvm-project/pull/8) the HotColdSplitting pass
+
 `20-oct-24`:
 - Did an initial investigation for relaxation elimination fixes
 - Opened a PR for relaxations elimination
