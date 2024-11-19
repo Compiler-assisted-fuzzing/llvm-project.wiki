@@ -22,3 +22,6 @@ One may need to use llc to trigger certain pass, and then compile it to ELF form
 3. Use clang again: `./build/bin/clang --target=riscv64-unknown-linux-gnu test.s`
 
 *Note*: it is possible you'll need to specify the `--gcc-toolchain` and `--sysroot` for clang in steps 1 and 3 above
+
+### GLIBC version
+GCC 13 introduced new GLIBC, which may work poorly on some of the systems. In case of such an error, try to compile with different (previous) GCC toolchain.
