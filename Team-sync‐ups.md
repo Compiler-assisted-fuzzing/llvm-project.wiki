@@ -1,3 +1,16 @@
+`21-nov-24` (ITMO):
+- Shared current context to our curator
+  - LLVM modifications for BPU are done. Next up: L1I caches
+  - No huge projects for BPU, however, there are some for instruction caches
+- We can try to use [CSmith](https://github.com/csmith-project/csmith) for test cases generation
+- We should start playing around with [stress-ng](https://github.com/ColinIanKing/stress-ng)
+- Discussed topics for face-to-face scheduled on `26-nov-24`
+  - How to detect we've found a bug? Except non-returning programs
+  - Any other CPU components to test
+  - Present current solutions for L1I testing from LLVM side
+  - Brainstorm on other ways of testing instruction caches
+  - More profitable test generations
+
 `17-nov-24`:
 - Discussed future plans for face-to-face meeting with Syntacore
 - Deepen team's expretise on Dmitry Sokolov on his PR (MBB-placement)
