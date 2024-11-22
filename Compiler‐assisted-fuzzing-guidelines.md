@@ -1,10 +1,3 @@
-## How to add new fuzzing component
-
-- Add it to list in `Clang.cpp` (`CorrectOpts` vector)
-- Create it in LLVMCompilerAssistedFuzzing library (basically add it to `FuzzInfo.*` files). Make sure to add it to `Components` array!
-- Additionally add it to `--fuzz` option's Values in `Options.td`
-- You're good to go
-
 ## How to fuzz anything:
 
 - Use the `--fuzz=<component's name>` option
@@ -16,6 +9,13 @@
 *TODO: Refactor seed and statistics a bit so that we don't have to set this up*
 
 *Note*: it is also possible to dump the seed and stats from compiler-assisted fuzzer prototype. Just pass the `-fuzz-stats-dump` and `-fseed-dump` to the Clang when compiling
+
+## How to add new fuzzing component
+
+- Add it to list in `Clang.cpp` (`CorrectOpts` vector)
+- Create it in LLVMCompilerAssistedFuzzing library (basically add it to `FuzzInfo.*` files). Make sure to add it to `Components` array!
+- Additionally add it to `--fuzz` option's Values in `Options.td`
+- You're good to go
 
 ## How to write code snippets for verification
 
