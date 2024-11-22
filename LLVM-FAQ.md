@@ -1,8 +1,39 @@
-This document briefly describes errors that may occur during LLVM/Clang usage for RISC-V target.
+This document briefly describes issues that may occur during LLVM/Clang development for RISC-V target.
+
+## Debugging Clang
+Basic pipeline is:
+- [GDB > 10](https://discourse.llvm.org/t/debug-dwarf-generated-incomplete-in-some-case/63807/2)
+- [Debug](https://llvm.org/docs/CMake.html#frequently-used-cmake-variables) Clang build
+
+```bash
+gdb clang++
+<set breakpoint>
+set follow-fork-mode child
+r <additional flags> test.cpp
+```
+
+OR it is also possible to use `-fintegrated-cc1` option:
+
+```bash
+gdb clang++
+<set breakpoint>
+r -fintegrated-cc1 <additional flags> test.cpp
+```
+
+Tips:
+- almost everything in LLVM has `dump()` method, so it should be used as much as you can to understand what's going on
+- utilize the [Text User Interface](https://sourceware.org/gdb/current/onlinedocs/gdb.html/TUI.html) from GDB. To use it, simply type the `tui enable`. To exit, use `tui disable` or `Ctrl+A`
+
+Useful links:
+- [How to debug Clang for learning](https://discourse.llvm.org/t/how-to-debug-clang-for-learning/2708)
+- [How to debug LLVM source](https://stackoverflow.com/questions/28105766/how-to-debug-llvm-source)
+- [LLVM Debugging tips and tricks](https://bholt.org/posts/llvm-debugging.html)
+
+## LLVM compilation
 
 ### Missing headers
 One may encounter error for standard library headers missing when cross-compiling:
-```
+```bash
 fatal error: 'iostream' file not found
     1 | #include <iostream>
       |          ^~~~~~~~~~
