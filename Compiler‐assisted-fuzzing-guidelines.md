@@ -1,4 +1,4 @@
-## How to fuzz anything:
+## How to fuzz anything
 
 - Use the `--fuzz=<component's name>` option
 - For reproducibility please set the `--fseed=<number>` flag, making the fuzzer use the same seed for all files in the project you're fuzzing
