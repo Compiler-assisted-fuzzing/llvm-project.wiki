@@ -22,7 +22,7 @@ r -fintegrated-cc1 <additional flags> test.cpp
 
 Tips:
 - almost everything in LLVM has `dump()` method, so it should be used as much as you can to understand what's going on
-- utilize the [Text User Interface](https://sourceware.org/gdb/current/onlinedocs/gdb.html/TUI.html) from GDB. To use it, simply type the `tui enable`. To exit, use `tui disable` or `Ctrl+A`
+- utilize the [Text User Interface](https://sourceware.org/gdb/current/onlinedocs/gdb.html/TUI.html) from GDB. To use it, simply type the `tui enable`. To exit, use `tui disable` or `Ctrl+X` and `A` (subsequently)
 - utilize useful LLVM/Clang command-line options: `-print-changed`, `-stop-after`, `-debug-only`, etc.
 
 Useful links:
