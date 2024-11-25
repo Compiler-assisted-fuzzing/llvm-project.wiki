@@ -1,3 +1,20 @@
+`24-nov-24`:
+- Arseny shared context of his work to the team
+  - HotColdSplitting pass cut and added as BasicBlocksExtraction pass
+  - We need to think about splitting global data into different section inside generated binary
+- Investigation of copying BB into buffer:
+  - Scenario we want to achieve with compiler methods: https://godbolt.org/z/Tzffn6GEE
+  - There are major concerns about this task in general, see [here](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/14#issuecomment-2496106118)
+  - If we're implementing it, this should be split in two passes:
+    1. BB extraction, copying and instrumentation with custom metadata
+    2. Approximate functions size calculation somewhere close to `AsmPrinter`
+- MBB pass fuzzing is tested on LicheePi and ready to be merged
+- CSmith investigation:
+  - Not much of an effect for instruction caches/BPU: no `if` settings
+  - Can be used for data caches
+- MBB shuffling pass is being investigated by Dmitry Sokolov
+- Dmitry Zubakhin is very close to adding SSH connection to board
+
 `21-nov-24` (ITMO):
 - Shared current context to our curator
   - LLVM modifications for BPU are done. Next up: L1I caches
