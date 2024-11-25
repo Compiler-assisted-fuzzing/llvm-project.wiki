@@ -14,6 +14,7 @@
   - Can be used for data caches
 - MBB shuffling pass is being investigated by Dmitry Sokolov
 - Dmitry Zubakhin is very close to adding SSH connection to board
+- stress-ng building & usability pipeline is to be investigated
 
 `21-nov-24` (ITMO):
 - Shared current context to our curator
