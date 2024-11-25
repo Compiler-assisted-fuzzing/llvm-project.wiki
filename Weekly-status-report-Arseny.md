@@ -1,3 +1,9 @@
+`24-nov-24`:
+- Reviewed random noops-insertion pass (merged)
+- Introduced BasicBlocksExtraction pass for task [15](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/15)
+  - Essentially it is cut version of HotColdSplitting
+  - Each extracted function in its own section
+
 `17-nov-24`:
 - Reviewed the MBB-placement pass (everything's OK)
 - Created and ran the simple test on LicheePi for my changes
