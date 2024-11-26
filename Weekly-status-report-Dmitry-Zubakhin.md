@@ -12,7 +12,9 @@ Already:
 * Integrate generic approach
 * x86
 
-Need to rewrite in risc-v
-
-Сделать фокус на выравнивание(могут быть легальные падения)
-Разница между 2byte or 4byte nop
+`26 nov 2024`
+- Prepare VPN network server
+- Bringup LicheePi4A (Boot Debian, Add VPN network 10.8.0.2)
+Was some troubles with BSP TH1520
+- Investigate stress-ng, found options for l1i, bpu, cache coherency
+- TODO: CICD
