@@ -18,3 +18,9 @@
 - Continuing rewriting nope insertion pass
 - Looking at RISCV L1I cache in scope of fuzzing variants
 - Investigating possibilities of dynamic basic blocks movement for L1I cache fuzzing purposes
+
+`24-nov-24`:
+
+- Implemented NoopInsertionPass (merged)
+- Investigated bounderies and limitations of dynamic basic blocks movement
+- Explored ways of extraction basic blocks from function
