@@ -1,3 +1,26 @@
+`01-dec-24`:
+- Dmitry Sokolov will need to:
+  - Write notes on CSmith usage
+  - Continue his work on MBB shuffling
+- Dmitry Zubakhin will need to:
+  - Write a tutorial for LicheePi connection on wiki page
+  - Write an example of stress-ng usage
+  - Continue his [work](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/19) on CI/CD pipeline
+- Denis [investigated](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/14#issuecomment-2509780123) on code and relocations model
+- Arseny will need to investigate on LLVM IR attributes inheritance
+- Plan for BB copying pass:
+   1. Add an artificial cumulative branch and do PRs there, until the whole task will be completed
+   2. Add commit for code and relocation model passthrough
+   3. Add pass for BB copying:
+      1. Traverse LLVM module for `Function`s with `extracted` attributes
+         - This should be done *after* `BasicBlocksExtraction` pass
+         - Use seed to decide whether this BB should be copied
+      2. Go to function call-site (see the LLVM's `use` API)
+      3. Replace call with appropriate code (`mmap` + `memcpy` + `operator()`/`std::invoke`)
+      4. Instrumentate extracted basic block for further size measurements somewhere near `AsmPrinter`
+   4. Measure the size when the function size is almost known
+- Arseny will need to test his pass on LicheePi ASAP
+
 `28-nov-24` (ITMO):
 - Shared feedback from Syntacore with ITMO curator
 - We'll need to investigate whether it is possible to build Postgres with Clang at all
