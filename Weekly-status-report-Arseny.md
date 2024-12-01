@@ -1,3 +1,8 @@
+`01-dec-24`:
+- Organised face-to-face workshop with Syntacore in Times
+- Prepared slides & held talk on workshop
+- Prepared slides & held talk on ITMO Software Engineering course sprint
+
 `24-nov-24`:
 - Reviewed random noops-insertion pass (merged)
 - Introduced BasicBlocksExtraction pass for task [15](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/15)
