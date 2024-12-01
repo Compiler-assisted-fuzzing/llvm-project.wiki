@@ -1,3 +1,25 @@
+`28-nov-24` (ITMO):
+- Shared feedback from Syntacore with ITMO curator
+- We'll need to investigate whether it is possible to build Postgres with Clang at all
+
+`26-nov-24` (Syntacore):
+- Shared whole context and current tasks with Syntacore
+- Copying BB into buffer task:
+  - Addressed [concerns](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/14), need to investigate further:
+    - Possibly take a look at how LLVM's JIT does it
+    - Patch the addresses in compile-time? Looks too complex
+    - Need to debug on why the C code with `-fPIC` option doesn't work: we need absolute addresses for `call`/`load`/`store`
+    - If we're unable to fix the issue with PIC, we'll still need to do this task with constraints on no address-using instructions in copied BB
+  - Don't postpone it, this task is possibly the most profitable one
+- This sprint should be used to massively load the LicheePi board:
+  - stress-ng with [lots](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/13#issuecomment-2499816257) of options
+  - [CSmith](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/12) is most likely won't be somewhat effective: huge projects should be our main focus
+  - Probably try out Postgres and its benchmarks too
+- General quiestions:
+  - CPU bugs detection: staying on binary way
+  - Next CPU components to test: L1D, but right now we need to focus on the current tasks instead of widening the fuzzing components
+  - Random test generations won't be effective: the CPU verifiers generate test most likely better than any open-source generator
+
 `24-nov-24`:
 - Arseny shared context of his work to the team
   - HotColdSplitting pass cut and added as BasicBlocksExtraction pass
