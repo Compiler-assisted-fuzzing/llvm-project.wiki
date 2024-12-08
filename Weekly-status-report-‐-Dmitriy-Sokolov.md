@@ -23,12 +23,22 @@
 - Trying to trigger `MachineBlocPlacement
 
 `3 nov 2024`
-- indirect modifications in `MachineBlockPlacement` by changing logics of branch probability and block frequency passes
+- Indirect modifications in `MachineBlockPlacement` by changing logics of branch probability and block frequency passes
 
 `10 nov 2024`
 - Looking more precisely at llvm profile-guided optimization (PGO), what kind of data collected and how they are used
 - Continuing `MachineBlockPlacement` modifications
 
 `17 nov 2024`
-- TODO: create pass that shuffles machine basic blocks
-- TODO: Localize changes in branch prob pass to block placement pass directly
+- Analysis of the requirements on the pass that shuffles machine basic blocks
+- `MachineBasicBlockPlacement` probabilities and frequencies localization
+
+`24 nov 2024`
+- Begin machine basic block shuffling pass
+- Checked `CSmith` C-program generator as a way to generate suitable tests for our tool
+
+`1 nov 2024`
+- Created MBB shuffling skeleton
+
+`8 nov 2024`
+- Finished MBB shuffling pass (no configurable random)
