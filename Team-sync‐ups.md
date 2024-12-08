@@ -1,3 +1,15 @@
+`08-dec-24`:
+- BB extraction pass was merged
+  - Tests were run on LicheePi
+- Dmitry Zubakhin continues to work on CI/CD, along with kernel swapping side-quest
+- Dmitry Sokolov is almost done with MBB shuffling
+  - All we can dump are some indirect facts about shuffling happened, the whole dump almost always will be too huge to understand
+  - Sanity check test run on LicheePi remains
+  - Possible future work (definetely not right now): more fuzzing settings
+- BB copying is in progress:
+  - Arseny's [concerns](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/14#issuecomment-2523724988) for BB copying into buffer are almost dispelled: we can simply declare `mmap` function as another symbols (as usual) and let the linker to do the job
+  - Arseny will need to find and file the `WindowsMMap` utility in LLVM
+
 `01-dec-24`:
 - Dmitry Sokolov will need to:
   - Write notes on CSmith usage
