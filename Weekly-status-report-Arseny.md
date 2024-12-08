@@ -1,3 +1,9 @@
+`09-dec-24`:
+- Connected & run sanity-check tests for BB extraction pass on LicheePi
+  - Merged the BB extraction pass
+- Reviewed changes from [this](https://github.com/Compiler-assisted-fuzzing/llvm-project/pull/20) PR
+- [Investigated](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/14#issuecomment-2523724988) a lot on BB copying into buffer
+
 `01-dec-24`:
 - Organised face-to-face workshop with Syntacore in Times
 - Prepared slides & held talk on workshop
