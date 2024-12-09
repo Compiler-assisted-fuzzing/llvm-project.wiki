@@ -1,3 +1,11 @@
+`09-dec-24` (Syntacore & ITMO):
+- Shared current status
+- We cay not wait for BB copying task to be completed, but launch stress-ng with current options now
+- BB copying task:
+  - Instead of instrumenting IR with system call, we can create a small shared library, which we will link to, and use it to allocate pages for us
+- `21-jan-25` is the final sprint date
+- Next meeting: `23-dec-24`, we'll need to think about 2025 schedule
+
 `08-dec-24`:
 - BB extraction pass was merged
   - Tests were run on LicheePi
