@@ -24,3 +24,10 @@
 - Implemented NoopInsertionPass (merged)
 - Investigated bounderies and limitations of dynamic basic blocks movement
 - Explored ways of extraction basic blocks from function
+
+`08-dec-24`:
+
+- Investigated ways of generating code without relative addressing
+- Implemented passing `-relocation-model=static` and `-code-model=large` options to llvm
+- Looked at possibilities of generating OS specific functions (`mmap`) from LLVM IR
+- Started implementing pass for copying BBs into dynamically allocated buffer
