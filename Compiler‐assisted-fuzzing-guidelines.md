@@ -20,3 +20,8 @@
 ## How to write code snippets for verification
 
 - See [this](https://riscv.org/wp-content/uploads/2018/12/14.25-Tao-Liu-Richard-Ho-UVM-based-RISC-V-Processor-Verification-Platform.pdf) presentation
+
+## Visualizing differences in generated assembly code
+
+The main tool for reading generated assembly code is `objdump` with `-d` option. It should be available for RISC-V in any toolchain, for example, see [here](https://syntacore.com/tools/development-tools). The general use is something like `riscv64-unknown-linux-gnu-objdump -d output.o > output_objdump.txt`. For adding source code to the outputted assembly, use `-S` option. For source code to be added, the generated binary should contain debug information.
+
