@@ -1,3 +1,19 @@
+`15-dec-24`:
+- Shared stress-ng [context](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/13#issuecomment-2543305046) with the team
+- BB copying into buffer task:
+  - Concerns on how custom library should be used
+    - Arseny should look/ask for example
+  - The work will continue on 
+- CI/CD pipeline:
+  - It should be easy to replace linux kernel for our custom one
+    - It should be investigated whether we can use custom kernel instead of distributed one
+  - The CI/CD pipeline will use docker image to push build, which will be pulled on our side, built and used for stress-ng cross-compilation
+  - Dmitry Zubakhin will report on his CI/CD work more on thursday (`19-dec-24`)
+- By thursday (`19-dec-24`) Denis's issue with connection to board should be resolved
+- Arseny should compile and run stress-ng ASAP, as the ITMO deadline approaching
+  - Dmitry Sokolov's branch will be used too
+- BB shuffling: Dmitry Sokolov should run tests on LicheePi too
+
 `09-dec-24` (Syntacore & ITMO):
 - Shared current status
 - We cay not wait for BB copying task to be completed, but launch stress-ng with current options now
