@@ -1,3 +1,10 @@
+`16-dec-24`:
+- Investigated more on stress-ng cross-compilation using Clang
+  - [Faced](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/13#issuecomment-2543305046) compilation with flags issue
+- Investigated more on BB copying issue
+  - Concerns on how our custom library should be used
+  - We need to search for examples
+
 `09-dec-24`:
 - Connected & run sanity-check tests for BB extraction pass on LicheePi
   - Merged the BB extraction pass
