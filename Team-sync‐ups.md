@@ -1,3 +1,10 @@
+`23-dec-24` (...):
+Agenda:
+- Schedule for january (including Anton's vacation)
+- Hackaton?
+- L1D start
+
+
 `15-dec-24`:
 - Shared stress-ng [context](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/13#issuecomment-2543305046) with the team
 - BB copying into buffer task:
