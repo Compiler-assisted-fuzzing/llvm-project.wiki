@@ -1,10 +1,16 @@
 `23-dec-24` (...):
 Agenda:
 - Schedule for january (including Anton's vacation)
-- ~Hackaton?~ 29?
-
+- "Hackaton" on `29-dec-24`?
 - L1D start
 
+`22-dec-24`:
+- Linux build fails with `HOSTCC  scripts/basic/fixdep error: unknown target triple 'unknown'`
+- L1D research has [started](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/22)
+- Issues in MBB shuffling are fixed, need to do a sanity-check and merge
+- BB copying issues are [resolved](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/14) as the libc links properly
+- We need to ask Anton on LLVM modifications and possible projects to build
+- CI/CD pipeline is on the way: we know how to dump the sources into docker image, and now we need to build them on staging
 
 `15-dec-24`:
 - Shared stress-ng [context](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/13#issuecomment-2543305046) with the team
