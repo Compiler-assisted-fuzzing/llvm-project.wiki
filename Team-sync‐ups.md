@@ -1,7 +1,8 @@
 `23-dec-24` (...):
 Agenda:
 - Schedule for january (including Anton's vacation)
-- ~Hackaton?~
+- ~Hackaton?~ 29?
+
 - L1D start
 
 
