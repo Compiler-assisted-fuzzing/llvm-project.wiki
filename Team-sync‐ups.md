@@ -6,6 +6,7 @@ Agenda:
 - L1D start
 
 `22-dec-24`:
+- `29-dec-24` looks like ok date for full-day coding for project. We need to see if everyone's available
 - Linux build fails with `HOSTCC  scripts/basic/fixdep error: unknown target triple 'unknown'`
 - L1D research has [started](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/22)
 - Issues in MBB shuffling are fixed, need to do a sanity-check and merge
