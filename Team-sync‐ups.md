@@ -1,4 +1,5 @@
 `23-dec-24` (...):
+
 Agenda:
 - Schedule for january (including Anton's vacation)
 - "Hackaton" on `29-dec-24`?
