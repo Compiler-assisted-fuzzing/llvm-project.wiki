@@ -1,3 +1,9 @@
+`22-dec-24`:
+- Tried to build Linux using our Clang (unsuccessfully)
+- Run stress-ng with different options
+- Investigated on BB copying issue, now everything is resolved
+- Prepared slides for ITMO sprint
+
 `16-dec-24`:
 - Investigated more on stress-ng cross-compilation using Clang
   - [Faced](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/13#issuecomment-2543305046) compilation with flags issue
