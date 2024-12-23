@@ -18,3 +18,9 @@ Already:
 Was some troubles with BSP TH1520
 - Investigate stress-ng, found options for l1i, bpu, cache coherency
 - TODO: CICD
+
+`23 dec 2024`
+- Investigate Linux Image boot changing(in U-Boot)
+- Investigate CI Pipeline
+- Add GitHub scripts to build Docker Image
+- Working on (pulling image to build server)
