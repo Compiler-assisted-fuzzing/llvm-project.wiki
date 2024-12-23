@@ -6,6 +6,11 @@
   - GOT-like actions in middle-end: replace single `alloca` with pointer, after which goes another `alloca` to an object itself
 - We need to verify everything is seed-dependent (that is, reproducible with seed)
   - CI/CD should generate seed, and dump it with run result
+- We can take a look at `elf_diff` tool to compare differences in ELF files
+- Outer statistics for generated binary:
+  - Code size differences
+  - Sections alignment (sections positioning)
+  - Radars (tentative)
 
 `22-dec-24`:
 - `29-dec-24` looks like ok date for full-day coding for project. We need to see if everyone's available
