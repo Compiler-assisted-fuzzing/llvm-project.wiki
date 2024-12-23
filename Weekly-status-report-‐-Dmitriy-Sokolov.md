@@ -37,8 +37,11 @@
 - Begin machine basic block shuffling pass
 - Checked `CSmith` C-program generator as a way to generate suitable tests for our tool
 
-`1 nov 2024`
+`1 dec 2024`
 - Created MBB shuffling skeleton
 
-`8 nov 2024`
+`8 dec 2024`
 - Finished MBB shuffling pass (no configurable random)
+
+`23 dec 2024`
+- MBB shuffling pass refactoring, enable for I1L fuzzing
