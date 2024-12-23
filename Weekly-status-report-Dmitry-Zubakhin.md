@@ -23,4 +23,5 @@ Was some troubles with BSP TH1520
 - Investigate Linux Image boot changing(in U-Boot)
 - Investigate CI Pipeline
 - Add GitHub scripts to build Docker Image
+- Reconfigure board setup to access uart
 - Working on (pulling image to build server)
