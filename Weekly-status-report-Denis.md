@@ -31,3 +31,7 @@
 - Implemented passing `-relocation-model=static` and `-code-model=large` options to llvm
 - Looked at possibilities of generating OS specific functions (`mmap`) from LLVM IR
 - Started implementing pass for copying BBs into dynamically allocated buffer
+
+`22-dec-24`:
+
+- Started implementing BB Copying pass based on latest investigations
