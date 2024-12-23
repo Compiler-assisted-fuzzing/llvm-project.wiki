@@ -1,9 +1,11 @@
-`23-dec-24` (...):
-
-Agenda:
-- Schedule for january (including Anton's vacation)
-- "Hackaton" on `29-dec-24`?
-- L1D start
+`23-dec-24` (Syntacore & ITMO):
+- Tentative schedule for January (14 on request)
+- L1D: indirection is the key:
+  - scalar replacement of aggregates
+  - devirtualization
+  - GOT-like actions in middle-end: replace single `alloca` with pointer, after which goes another `alloca` to an object itself
+- We need to verify everything is seed-dependent (that is, reproducible with seed)
+  - CI/CD should generate seed, and dump it with run result
 
 `22-dec-24`:
 - `29-dec-24` looks like ok date for full-day coding for project. We need to see if everyone's available
