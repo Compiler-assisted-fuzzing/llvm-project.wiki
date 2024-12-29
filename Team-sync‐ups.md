@@ -1,3 +1,12 @@
+`29-dec-24`:
+- Statically allocated variables -> dynamically allocated variables
+  - At the beginning of the optimization pipeline
+  - Don't forget to delete!
+  - Denis can take it
+- Artificial `operator new`s. Take a look at https://llvm.org/docs/LangRef.html#call-instruction
+  - `ret attrs`? so no opt for artificial calls
+- Global objects extraction/shuffling
+
 `23-dec-24` (Syntacore & ITMO):
 - Tentative schedule for January (14 on request)
 - L1D: indirection is the key:
