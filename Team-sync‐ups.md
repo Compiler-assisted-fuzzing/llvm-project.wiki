@@ -1,11 +1,19 @@
 `29-dec-24`:
-- Statically allocated variables -> dynamically allocated variables
-  - At the beginning of the optimization pipeline
-  - Don't forget to delete!
-  - Denis can take it
-- Artificial `operator new`s. Take a look at https://llvm.org/docs/LangRef.html#call-instruction
-  - `ret attrs`? so no opt for artificial calls
-- Global objects extraction/shuffling
+- Brainstormed the L1D fuzzing component:
+  - Statically allocated variables -> dynamically allocated variables
+    - At the beginning of the optimization pipeline
+    - Don't forget to delete!
+    - Denis can take it
+  - Artificial `operator new`s between allocations. Take a look at https://llvm.org/docs/LangRef.html#call-instruction
+    - `ret attrs`? so no opt for artificial calls
+  - Global objects extraction/shuffling to sections
+- Arseny will also need to take a look at the seed and stats dumping
+- We need to use our seed for BB shuffling
+- Transfered some CI context:
+  - Syntacore's resources are used
+  - Currently only Arseny and Dmtitry Zubakhin can trigger the build
+  - Artifacts are on Syntacore's servers
+  - Telegram bot signalizes Dmitry Zubakhin about build result
 
 `23-dec-24` (Syntacore & ITMO):
 - Tentative schedule for January (14 on request)
