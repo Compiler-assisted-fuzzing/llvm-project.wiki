@@ -1,11 +1,12 @@
 `29-dec-24`:
-- Brainstormed the L1D fuzzing component:
-  - Statically allocated variables -> dynamically allocated variables
-    - At the beginning of the optimization pipeline
+- We had concerns about L1D ideas from Anton, so decided to think about other ways:
+  - Convert statically allocated variables to dynamically allocated variables
+    - Pass for it the beginning of the optimization pipeline
     - Don't forget to delete!
     - Denis can take it
   - Artificial `operator new`s between allocations. Take a look at https://llvm.org/docs/LangRef.html#call-instruction
     - `ret attrs`? so no opt for artificial calls
+  - *Note*: two passes above are quite similar to BB copying pass, so their addition can be cheap
   - Global objects extraction/shuffling to sections
 - Arseny will also need to take a look at the seed and stats dumping
 - We need to use our seed for BB shuffling
