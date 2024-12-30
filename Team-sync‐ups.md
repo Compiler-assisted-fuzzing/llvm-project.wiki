@@ -1,3 +1,6 @@
+Agenda:
+- Next meeting dates
+
 `29-dec-24`:
 - We had concerns about L1D ideas from Anton, so decided to think about other ways:
   - Convert statically allocated variables to dynamically allocated variables
