@@ -15,7 +15,7 @@ Agenda:
 - We need to use our seed for BB shuffling
 - Transfered some CI context:
   - Syntacore's resources are used
-  - Currently only Arseny and Dmtitry Zubakhin can trigger the build
+  - Currently only Arseny and Dmitry Zubakhin can trigger the build
   - Artifacts are on Syntacore's servers
   - Telegram bot signalizes Dmitry Zubakhin about build result
 
