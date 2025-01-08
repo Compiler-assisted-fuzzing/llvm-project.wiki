@@ -1,3 +1,5 @@
+Use riscv64-unknown-linux-gnu-objdump -s -j .custom1 ./GlobalVarTest.out to get data (not `-d`!)
+
 `22-dec-24`:
 - Tried to build Linux using our Clang (unsuccessfully)
 - Run stress-ng with different options
