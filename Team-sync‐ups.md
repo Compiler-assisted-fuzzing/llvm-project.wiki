@@ -1,7 +1,6 @@
 Agenda:
 - Next meeting dates
-- Where to fix seed issue for random noop insertion: https://github.com/Compiler-assisted-fuzzing/llvm-project/pull/11/files#diff-bac41c71569f27df21a843bcd74d2e604ed508afbdf141777761dfb545c5d228R6965
-- Where to fix seed issue for mbb shuffling: 
+- Where to fix seed issue for random noop insertion and mbb shuffling: https://github.com/Compiler-assisted-fuzzing/llvm-project/pull/11/files#diff-bac41c71569f27df21a843bcd74d2e604ed508afbdf141777761dfb545c5d228R6965 -- add handling for our custom seed here, and this seems to be all?
 
 `29-dec-24`:
 - We had concerns about L1D ideas from Anton, so decided to think about other ways:
