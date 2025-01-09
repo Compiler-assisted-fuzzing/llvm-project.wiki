@@ -5,6 +5,10 @@ Agenda:
 
 `09-jan-25`:
 - Next meetings: 14 jan - 20:00, 19 jan - 17:00
+- Dmitry Sokolov should cross-compile Postgres and run benchmarks on LicheePi
+  - Then we should transfer found options to CI
+- CI should utilize seed!
+- Dmitry Zubakhin will run stress-ng massively using builds from CI and report to [this ticket](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/21)
 
 `29-dec-24`:
 - We had concerns about L1D ideas from Anton, so decided to think about other ways:
