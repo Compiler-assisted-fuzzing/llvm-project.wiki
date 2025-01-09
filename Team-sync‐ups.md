@@ -1,14 +1,12 @@
-Agenda:
-- Next meeting dates
-- Where to fix seed issue for random noop insertion and mbb shuffling: https://github.com/Compiler-assisted-fuzzing/llvm-project/pull/11/files#diff-bac41c71569f27df21a843bcd74d2e604ed508afbdf141777761dfb545c5d228R6965 -- add handling for our custom seed here, and this seems to be all?
-- Fix two `mbb-shuffling` options registered
-
 `09-jan-25`:
-- Next meetings: 14 jan - 20:00, 19 jan - 17:00
+- Next meetings: `14-jan-25` - 20:00, `19-jan-25` - 17:00
 - Dmitry Sokolov should cross-compile Postgres and run benchmarks on LicheePi
   - Then we should transfer found options to CI
 - CI should utilize seed!
 - Dmitry Zubakhin will run stress-ng massively using builds from CI and report to [this ticket](https://github.com/Compiler-assisted-fuzzing/llvm-project/issues/21)
+- Core for BB copying pass is ready, pass needs some polishing and will be published in a few days
+- Global data extraction is almost done (needs some adjustments and tests on LicheePi)
+  - All other L1D passes will be unlocked once BB copying pass lands
 
 `29-dec-24`:
 - We had concerns about L1D ideas from Anton, so decided to think about other ways:
