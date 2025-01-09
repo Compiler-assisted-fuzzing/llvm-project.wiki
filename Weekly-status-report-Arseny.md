@@ -1,5 +1,11 @@
 Use riscv64-unknown-linux-gnu-objdump -s -j .custom1 ./GlobalVarTest.out to get data (not `-d`!)
 
+`09-jan-25`:
+- [Fixed](https://github.com/Compiler-assisted-fuzzing/llvm-project/tree/ArsenyBochkarev/stats-dump-fix) stats dumping
+- Investigated how to add *our* seed to noop insertion and mbb shuffling passes
+- [Added](https://github.com/Compiler-assisted-fuzzing/llvm-project/tree/ArsenyBochkarev/l1d-addition) L1D fuzzing component
+- [Added](https://github.com/Compiler-assisted-fuzzing/llvm-project/tree/ArsenyBochkarev/extract-global-data) global data extraction to unique sections
+
 `22-dec-24`:
 - Tried to build Linux using our Clang (unsuccessfully)
 - Run stress-ng with different options
