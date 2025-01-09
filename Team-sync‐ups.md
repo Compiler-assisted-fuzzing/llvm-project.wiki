@@ -3,6 +3,9 @@ Agenda:
 - Where to fix seed issue for random noop insertion and mbb shuffling: https://github.com/Compiler-assisted-fuzzing/llvm-project/pull/11/files#diff-bac41c71569f27df21a843bcd74d2e604ed508afbdf141777761dfb545c5d228R6965 -- add handling for our custom seed here, and this seems to be all?
 - Fix two `mbb-shuffling` options registered
 
+`09-jan-25`:
+- Next meetings: 14 jan - 20:00, 19 jan - 17:00
+
 `29-dec-24`:
 - We had concerns about L1D ideas from Anton, so decided to think about other ways:
   - Convert statically allocated variables to dynamically allocated variables
