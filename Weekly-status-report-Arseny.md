@@ -1,5 +1,3 @@
-Use riscv64-unknown-linux-gnu-objdump -s -j .custom1 ./GlobalVarTest.out to get data (not `-d`!)
-
 `09-jan-25`:
 - [Fixed](https://github.com/Compiler-assisted-fuzzing/llvm-project/tree/ArsenyBochkarev/stats-dump-fix) stats dumping
 - Investigated how to add *our* seed to noop insertion and mbb shuffling passes
