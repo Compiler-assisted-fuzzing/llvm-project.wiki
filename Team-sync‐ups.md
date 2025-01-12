@@ -1,3 +1,6 @@
+Agenda:
+- `mbb-shuffling` issue when running Clang with `--fuzz=l1i`
+
 `09-jan-25`:
 - Next meetings: `14-jan-25` - 20:00, `19-jan-25` - 17:00
 - Dmitry Sokolov should cross-compile Postgres and run benchmarks on LicheePi
