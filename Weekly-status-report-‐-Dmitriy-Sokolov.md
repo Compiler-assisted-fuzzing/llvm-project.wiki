@@ -45,3 +45,7 @@
 
 `23 dec 2024`
 - MBB shuffling pass refactoring, enable for I1L fuzzing
+
+`14 jan 2025`
+- PostgresQL build + regression tests. Going to crosscompile it
+- Resolving issues with mbb shuffling: options conflicts
