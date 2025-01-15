@@ -35,3 +35,8 @@
 `22-dec-24`:
 
 - Started implementing BB Copying pass based on latest investigations
+
+`12-jan-25`:
+
+- Implemented BB copying pass (merged)
+- Investigated ways of fuzzing L1D (fake allocations, dynamically allocate local variables)
