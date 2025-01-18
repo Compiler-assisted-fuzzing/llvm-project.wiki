@@ -1,8 +1,10 @@
-Agenda:
-- `mbb-shuffling` issue when running Clang with `--fuzz=l1i`
-
 `15-jan-25` (Syntacore):
-- Postgres was successfully cross-compile
+- Transferred current context to Anton
+- Anton thinks that the idea with artificial `new` operators will most likely not perform
+- In final presentation we should pay attention to statistics and results reproducibility
+
+`14-jan-25`:
+- Postgres was successfully compiled (for now, for x86). All tests run approximately 5 minutes
 - Stress-ng runs on timer is in process
 - BB copying pass is ready and working!
 
