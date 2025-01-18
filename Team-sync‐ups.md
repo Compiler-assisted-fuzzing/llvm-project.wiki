@@ -1,6 +1,11 @@
 Agenda:
 - `mbb-shuffling` issue when running Clang with `--fuzz=l1i`
 
+`15-jan-25` (Syntacore):
+- Postgres was successfully cross-compile
+- Stress-ng runs on timer is in process
+- BB copying pass is ready and working!
+
 `09-jan-25`:
 - Next meetings: `14-jan-25` - 20:00, `19-jan-25` - 17:00
 - Dmitry Sokolov should cross-compile Postgres and run benchmarks on LicheePi
